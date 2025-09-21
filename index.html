@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência de viagens 10 mil</title>
+</head>
+<body>
+    
+
+
+
+
+ 
+
+  <style>
+    :root{
+      --bg:#000000; --card:#d41d1d; --accent:#d30606; --muted:#140101; --glass: rgba(255,255,255,0.7);
+      --radius:14px; --maxw:1200px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,#fc9a07 0%, #ffffff 100%); color:#0b1220;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    }
+    .container{max-width:var(--maxw); margin:100 auto; padding:2rem}
+
+    /* Header */
+    header{background:transparent; position:sticky; top:0; z-index:50; backdrop-filter: blur(6px);}
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 0}
+    .brand{display:flex; align-items:center; gap:.75rem; font-weight:700}
+    .brand .logo{width:44px; height:44px; background:var(--accent); color:white; display:grid; place-items:center; border-radius:10px}
+    nav ul{display:flex; gap:1rem; list-style:none; margin:0; padding:0}
+    nav a{color:var(--muted); text-decoration:none; font-weight:600}
+    .cta{background:var(--accent); color:white; padding:.6rem .9rem; border-radius:10px; text-decoration:none; font-weight:700}
+
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:2rem; align-items:center; padding:3rem 0}
+    .hero h1{font-size:2.1rem; margin:0 0 .6rem}
+    .lead{color:var(--muted); margin-bottom:2.4rem}
+    .hero .card{background:var(--card); border-radius:var(--radius); padding:1.4rem; box-shadow:0 6px 30px rgba(11,18,32,0.06)}
+    .features{display:flex; gap:1rem; flex-wrap:wrap}
+    .feature{background:linear-gradient(180deg, rgba(0,75,141,0.06), rgba(0,75,141,0.02)); padding:.3rem .8rem; border-radius:20px; font-weight:600}
+
+    /* Services */
+    .services{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin:2rem 0}
+    .service{background:var(--card); padding:1.2rem; border-radius:12px; box-shadow:0 6px 20px rgba(11,18,32,0.04)}
+    .service h3{margin:.2rem 0 .6rem}
+    .service p{color:var(--muted); margin:0}
+
+    /* Portfolio */
+    .portfolio{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    .portfolio .item{border-radius:12px; overflow:hidden; background:linear-gradient(180deg,#eef5ff,#fff); padding:1rem}
+    .portfolio img{width:100%; height:160px; object-fit:cover; display:block; border-radius:8px}
+
+    /* About + Contact */
+    .split{display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:2rem}
+    footer{margin-top:3rem; padding:2rem 0; color:var(--muted); font-size:.95rem}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .services, .portfolio{grid-template-columns:repeat(2,1fr)}
+      .split{grid-template-columns:1fr}
+      nav ul{display:none}
+      .mobile-toggle{display:block}
+    }
+    @media (max-width:560px){
+      .services, .portfolio{grid-template-columns:1fr}
+      .brand .text{display:none}
+    }
+
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .btn{display:inline-block; padding:.6rem .9rem; border-radius:35px; text-decoration:none}
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:1rem}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">N</div>
+        <div class="text">
+          <div><em><mark>Agência</mark></em> <strong><em>dez mil</em></strong></div>
+          <div class="muted" style="font-size:15px">Soluções digitais</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div style="display:flex; gap:.6rem">
+        <a class="cta" href="#contato">Solicitar proposta</a>
+        <button class="mobile-toggle btn" aria-label="Abrir menu" style="display:none">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Design e desenvolvimento que convertem — presença digital com estratégia.</h1>
+        <p class="lead">Criamos sites, lojas e campanhas digitais pensadas para resultados. UX, performance e identidade visual alinhados à sua marca.</p>
+
+        <div class="features">
+          <div class="feature">Sites responsivos</div>
+          <div class="feature">SEO técnico</div>
+          <div class="feature">Branding</div>
+          <div class="feature">E‑commerce</div>
+        </div>
+
+        <div style="margin-top:1.2rem">
+          <a class="btn cta" href="#contato">Peça uma proposta</a>
+          <a class="btn" href="#portfolio" style="margin-left:.6rem">Ver portfólio</a>
+        </div>
+
+        <section id="servicos" style="margin-top:2rem">
+          <h2 style="margin-bottom:.6rem">Nossos serviços</h2>
+          <div class="services">
+            <article class="service">
+              <h3>Web design & UX</h3>
+              <p>Design centrado no usuário, prototipagem e testes para criar experiências claras e eficientes.</p>
+            </article>
+            <article class="service">
+              <h3>Desenvolvimento</h3>
+              <p>Sites performáticos, manutenção e integração com APIs e plataformas de pagamento.</p>
+            </article>
+            <article class="service">
+              <h3>Marketing digital</h3>
+              <p>SEO, campanhas pagas e estratégias de conteúdo para aumentar alcance e conversão.</p>
+            </article>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="card">
+        <h4>Depoimento</h4>
+        <p class="muted">"Agência Nova redesenhou nosso site e dobrou o tráfego em 3 meses — profissionalismo e entrega no prazo."</p>
+        <div style="margin-top:1rem">
+          <strong>Camila Rezende</strong><br><span class="muted">CEO — Marca Exemplar</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portfólio</h2>
+      <p class="muted">Projetos selecionados — websites, e‑commerce e identidade visual.</p>
+      <div class="portfolio" style="margin-top:1rem">
+        <div class="item"><img src="https://picsum.photos/seed/p1/800/600" alt="Projeto 1"><h4>Loja Alpha</h4><p class="muted">E‑commerce com catálogo dinâmico e checkout otimizado.</p></div>
+        <div class="item"><img src="https://picsum.photos/seed/p2/800/600" alt="Projeto 2"><h4>Portal Saúde</h4><p class="muted">Portal institucional com sistema de agendamento.</p></div>
+        <div class="item"><img src="https://picsum.photos/seed/p3/800/600" alt="Projeto 3"><h4>Startup Beta</h4><p class="muted">Landing e material de marca para rodada de investimento.</p></div>
+      </div>
+    </section>
+
+    <section class="split">
+      <div id="sobre">
+        <h2>Sobre nós</h2>
+        <p class="muted">Agência Nova é uma equipe enxuta de designers e desenvolvedores com foco em resultados. Acreditamos em processos colaborativos, entregas claras e código bem estruturado.</p>
+
+        <ul class="muted" style="margin-top:1rem">
+          <li>Equipe multidisciplinar</li>
+          <li>Metodologia ágil</li>
+          <li>Entregas documentadas</li>
+        </ul>
+      </div>
+
+      <div id="contato">
+        <h2>Contato</h2>
+        <p class="muted">Pronto para começar? Envie uma mensagem com breves informações do projeto.</p>
+
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="grid-2">
+            <input name="nome" type="text" placeholder="Nome" required style="padding:.8rem;border-radius:10px;border:1px solid #e6eef8">
+            <input name="email" type="email" placeholder="E-mail" required style="padding:.8rem;border-radius:10px;border:1px solid #e6eef8">
+          </div>
+          <div style="margin-top:.8rem">
+            <input name="empresa" type="text" placeholder="Empresa (opcional)" style="padding:.8rem;border-radius:10px;border:1px solid #e6eef8; width:100%">
+          </div>
+          <div style="margin-top:.8rem">
+            <textarea name="mensagem" placeholder="Descreva o projeto" rows="6" style="width:100%; padding:.9rem; border-radius:10px; border:1px solid #e6eef8" required></textarea>
+          </div>
+          <div style="margin-top:.8rem; display:flex; gap:.6rem">
+            <button type="submit" class="cta">Enviar mensagem</button>
+            <a href="mailto:contato@agencianova.com.br?subject=Orçamento" class="btn">Ou envie por e‑mail</a>
+          </div>
+        </form>
+
+        <div id="success" style="display:none; margin-top:1rem; padding:1rem; background:linear-gradient(180deg,#ecffef,#f7fff6); border-radius:10px; color:#074d2b">Mensagem enviada! Agradecemos — responderemos em até 48h.</div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap">
+        <div>
+          <strong>Agência  de viagens dez mil</strong><br>
+          <span class="muted">Rua Exemplo, 123 — São Paulo, SP</span>
+        </div>
+        <div class="muted">© <span id="ano"></span> Agência Nova. Todos os direitos reservados.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // small interactive bits
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const data = new FormData(form);
+      // Do basic validation (already handled by required attributes)
+      // This demo simulates a send and shows a success message. Replace with fetch() to your backend.
+      form.style.opacity = '0.6';
+      setTimeout(()=>{
+        form.reset();
+        form.style.opacity = '1';
+        document.getElementById('success').style.display = 'block';
+      }, 800);
+    }
+
+    // Mobile toggle (simple)
+    const toggle = document.querySelector('.mobile-toggle');
+    toggle && toggle.addEventListener('click', ()=>{
+      const nav = document.querySelector('nav ul');
+      if(!nav) return;
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+      nav.style.flexDirection = 'column';
+      nav.style.position = 'absolute';
+      nav.style.right = '1rem';
+      nav.style.top = '64px';
+      nav.style.background = 'var(--glass)';
+      nav.style.padding = '1rem';
+      nav.style.borderRadius = '10px';
+    });
+  </script>
+
+
+</body>
+</html>
